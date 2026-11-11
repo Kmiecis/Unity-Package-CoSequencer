@@ -1395,6 +1395,18 @@ namespace Common.Coroutines
 
         public static IEnumerator MaximumParticleDeltaTime(float target, float duration, Func<float, float> easer = null)
             => ValueTo(UTime.GetMaximumParticleDeltaTime, target, UTime.SetMaximumParticleDeltaTime, Realtime(duration, easer));
+
+        public static IEnumerator TimeScale(float target, IEnumerator<float> timer)
+            => ValueTo(UTime.GetTimeScale, target, UTime.SetTimeScale, timer);
+
+        public static IEnumerator FixedDeltaTime(float target, IEnumerator<float> timer)
+            => ValueTo(UTime.GetFixedDeltaTime, target, UTime.SetFixedDeltaTime, timer);
+
+        public static IEnumerator MaximumDeltaTime(float target, IEnumerator<float> timer)
+            => ValueTo(UTime.GetMaximumDeltaTime, target, UTime.SetMaximumDeltaTime, timer);
+
+        public static IEnumerator MaximumParticleDeltaTime(float target, IEnumerator<float> timer)
+            => ValueTo(UTime.GetMaximumParticleDeltaTime, target, UTime.SetMaximumParticleDeltaTime, timer);
         #endregion
     }
 }

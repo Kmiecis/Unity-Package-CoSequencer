@@ -1,3 +1,4 @@
+using System;
 using Common.Coroutines;
 using System.Collections;
 using UnityEditor;
@@ -7,6 +8,7 @@ namespace CommonEditor.Coroutines
 {
     [CanEditMultipleObjects]
     [CustomEditor(typeof(CoSequencer))]
+    [Obsolete("Use CoSequence instead")]
     public class CoSequencerEditor : SegmentBehaviourEditor
     {
         private SegmentsMenu _menu;
@@ -32,6 +34,7 @@ namespace CommonEditor.Coroutines
     }
 
     [CustomPropertyDrawer(typeof(CoSequencer))]
+    [Obsolete("Use CoSequence instead")]
     public class CoSequencerDrawer : PropertyDrawer
     {
         public override void OnGUI(Rect position, SerializedProperty property, GUIContent label)

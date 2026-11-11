@@ -8,6 +8,7 @@ using UnityEngine.Serialization;
 namespace Common.Coroutines
 {
     [Serializable]
+    [Obsolete("Use CoSequence instead")]
     public abstract class Segment : ISegment
     {
 #if UNITY_EDITOR
@@ -41,12 +42,14 @@ namespace Common.Coroutines
         }
     }
 
+    [Obsolete("Use CoSequence instead")]
     public abstract class TimedSegment : Segment
     {
         public float duration = 1.0f;
         public AnimationCurve easer = UAnimationCurve.EaseInOutNormalized();
     }
 
+    [Obsolete("Use CoSequence instead")]
     public abstract class SetSegment<TComponent, TValue> : Segment
     {
         [FormerlySerializedAs("animator"), FormerlySerializedAs("audio"), FormerlySerializedAs("camera"),
@@ -59,6 +62,7 @@ namespace Common.Coroutines
         public TValue target;
     }
 
+    [Obsolete("Use CoSequence instead")]
     public abstract class TowardsSegment<TComponent, TValue> : Segment
     {
         [FormerlySerializedAs("animator"), FormerlySerializedAs("audio"), FormerlySerializedAs("camera"),
@@ -73,6 +77,7 @@ namespace Common.Coroutines
         public AnimationCurve easer = UAnimationCurve.EaseInOutNormalized();
     }
 
+    [Obsolete("Use CoSequence instead")]
     public abstract class BetweenSegment<TComponent, TValue> : Segment
     {
         [FormerlySerializedAs("animator"), FormerlySerializedAs("audio"), FormerlySerializedAs("camera"),
@@ -88,6 +93,7 @@ namespace Common.Coroutines
         public AnimationCurve easer = UAnimationCurve.EaseInOutNormalized();
     }
 
+    [Obsolete("Use CoSequence instead")]
     public abstract class ConsumerSegment<TValue> : Segment
     {
         public UnityEvent<TValue> consumer = new UnityEvent<TValue>();

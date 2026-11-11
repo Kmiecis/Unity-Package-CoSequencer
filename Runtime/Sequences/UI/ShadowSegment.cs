@@ -8,6 +8,7 @@ namespace Common.Coroutines.Segments
     #region EffectColor
     [Serializable]
     [SegmentMenu("Set", SegmentPath.ShadowEffectColor, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ShadowEffectColorSetSegment : SetSegment<Shadow, Color>
     {
         public ShadowEffectColorSetSegment()
@@ -19,6 +20,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.ShadowEffectColor, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ShadowEffectColorSegment : TowardsSegment<Shadow, Color>
     {
         public ShadowEffectColorSegment()
@@ -30,6 +32,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.ShadowEffectColor, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ShadowEffectColorBetweenSegment : BetweenSegment<Shadow, Color>
     {
         public ShadowEffectColorBetweenSegment()
@@ -46,6 +49,7 @@ namespace Common.Coroutines.Segments
     #region EffectFade
     [Serializable]
     [SegmentMenu("Set", SegmentPath.ShadowEffectFade, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ShadowEffectFadeSetSegment : SetSegment<Shadow, float>
     {
         public override void OnValidate()
@@ -57,6 +61,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.ShadowEffectFade, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ShadowEffectFadeSegment : TowardsSegment<Shadow, float>
     {
         public override void OnValidate()
@@ -68,6 +73,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.ShadowEffectFade, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ShadowEffectFadeBetweenSegment : BetweenSegment<Shadow, float>
     {
         public override void OnValidate()
@@ -84,6 +90,7 @@ namespace Common.Coroutines.Segments
     #region EffectGradient
     [Serializable]
     [SegmentMenu("Effect Gradient", SegmentPath.Shadow, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ShadowEffectGradientSegment : TowardsSegment<Shadow, Gradient>
     {
         public override IEnumerator Build()

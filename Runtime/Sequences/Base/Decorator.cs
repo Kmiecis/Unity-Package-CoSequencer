@@ -4,6 +4,7 @@ using System.Collections;
 namespace Common.Coroutines
 {
     [Serializable]
+    [Obsolete("Use CoSequence instead")]
     public abstract class Decorator : Segment, IDecorator
     {
         public abstract IEnumerator Build(ILink previous);

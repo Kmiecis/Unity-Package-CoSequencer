@@ -7,6 +7,7 @@ namespace Common.Coroutines.Segments
     #region AnchorMin
     [Serializable]
     [SegmentMenu("Set", SegmentPath.RectTransformAnchorMin, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMinSetSegment : SetSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -15,6 +16,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.RectTransformAnchorMin, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMinSegment : TowardsSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -23,6 +25,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards X", SegmentPath.RectTransformAnchorMin, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMinXSegment : TowardsSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -31,6 +34,7 @@ namespace Common.Coroutines.Segments
     
     [Serializable]
     [SegmentMenu("Towards Y", SegmentPath.RectTransformAnchorMin, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMinYSegment : TowardsSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -39,6 +43,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.RectTransformAnchorMin, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMinBetweenSegment : BetweenSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -47,6 +52,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between X", SegmentPath.RectTransformAnchorMin, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMinXBetweenSegment : BetweenSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -55,6 +61,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between Y", SegmentPath.RectTransformAnchorMin, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMinYBetweenSegment : BetweenSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -63,6 +70,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("By", SegmentPath.RectTransformAnchorMin, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMinBySegment : TowardsSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -71,6 +79,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("For", SegmentPath.RectTransformAnchorMin, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMinForSegment : TowardsSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -81,6 +90,7 @@ namespace Common.Coroutines.Segments
     #region AnchorMax
     [Serializable]
     [SegmentMenu("Set", SegmentPath.RectTransformAnchorMax, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMaxSetSegment : SetSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -89,6 +99,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.RectTransformAnchorMax, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMaxSegment : TowardsSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -97,6 +108,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards X", SegmentPath.RectTransformAnchorMax, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMaxXSegment : TowardsSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -105,6 +117,7 @@ namespace Common.Coroutines.Segments
     
     [Serializable]
     [SegmentMenu("Towards Y", SegmentPath.RectTransformAnchorMax, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMaxYSegment : TowardsSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -113,6 +126,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.RectTransformAnchorMax, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMaxBetweenSegment : BetweenSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -121,6 +135,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between X", SegmentPath.RectTransformAnchorMax, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMaxXBetweenSegment : BetweenSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -129,6 +144,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between Y", SegmentPath.RectTransformAnchorMax, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMaxYBetweenSegment : BetweenSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -137,6 +153,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("By", SegmentPath.RectTransformAnchorMax, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMaxBySegment : TowardsSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -145,6 +162,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("For", SegmentPath.RectTransformAnchorMax, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMaxForSegment : TowardsSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -155,6 +173,7 @@ namespace Common.Coroutines.Segments
     #region AnchorMove
     [Serializable]
     [SegmentMenu("Set", SegmentPath.RectTransformAnchorMove, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMoveSetSegment : SetSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -163,6 +182,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.RectTransformAnchorMove, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMoveSegment : TowardsSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -171,6 +191,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards X", SegmentPath.RectTransformAnchorMove, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMoveXSegment : TowardsSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -179,6 +200,7 @@ namespace Common.Coroutines.Segments
     
     [Serializable]
     [SegmentMenu("Towards Y", SegmentPath.RectTransformAnchorMove, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMoveYSegment : TowardsSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -187,6 +209,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.RectTransformAnchorMove, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMoveBetweenSegment : BetweenSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -195,6 +218,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between X", SegmentPath.RectTransformAnchorMove, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMoveXBetweenSegment : BetweenSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -203,6 +227,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between Y", SegmentPath.RectTransformAnchorMove, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMoveYBetweenSegment : BetweenSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -211,6 +236,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("By", SegmentPath.RectTransformAnchorMove, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMoveBySegment : TowardsSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -219,6 +245,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("For", SegmentPath.RectTransformAnchorMove, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformAnchorMoveForSegment : TowardsSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -229,6 +256,7 @@ namespace Common.Coroutines.Segments
     #region OffsetMin
     [Serializable]
     [SegmentMenu("Set", SegmentPath.RectTransformOffsetMin, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformOffsetMinSetSegment : SetSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -237,6 +265,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.RectTransformOffsetMin, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformOffsetMinSegment : TowardsSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -245,6 +274,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards X", SegmentPath.RectTransformOffsetMin, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformOffsetMinXSegment : TowardsSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -253,6 +283,7 @@ namespace Common.Coroutines.Segments
     
     [Serializable]
     [SegmentMenu("Towards Y", SegmentPath.RectTransformOffsetMin, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformOffsetMinYSegment : TowardsSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -261,6 +292,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.RectTransformOffsetMin, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformOffsetMinBetweenSegment : BetweenSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -269,6 +301,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between X", SegmentPath.RectTransformOffsetMin, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformOffsetMinXBetweenSegment : BetweenSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -277,6 +310,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between Y", SegmentPath.RectTransformOffsetMin, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformOffsetMinYBetweenSegment : BetweenSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -285,6 +319,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("By", SegmentPath.RectTransformOffsetMin, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformOffsetMinBySegment : TowardsSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -293,6 +328,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("For", SegmentPath.RectTransformOffsetMin, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformOffsetMinForSegment : TowardsSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -303,6 +339,7 @@ namespace Common.Coroutines.Segments
     #region OffsetMax
     [Serializable]
     [SegmentMenu("Set", SegmentPath.RectTransformOffsetMax, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformOffsetMaxSetSegment : SetSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -311,6 +348,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.RectTransformOffsetMax, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformOffsetMaxSegment : TowardsSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -319,6 +357,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards X", SegmentPath.RectTransformOffsetMax, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformOffsetMaxXSegment : TowardsSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -327,6 +366,7 @@ namespace Common.Coroutines.Segments
     
     [Serializable]
     [SegmentMenu("Towards Y", SegmentPath.RectTransformOffsetMax, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformOffsetMaxYSegment : TowardsSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -335,6 +375,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.RectTransformOffsetMax, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformOffsetMaxBetweenSegment : BetweenSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -343,6 +384,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between X", SegmentPath.RectTransformOffsetMax, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformOffsetMaxXBetweenSegment : BetweenSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -351,6 +393,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between Y", SegmentPath.RectTransformOffsetMax, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformOffsetMaxYBetweenSegment : BetweenSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -359,6 +402,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("By", SegmentPath.RectTransformOffsetMax, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformOffsetMaxBySegment : TowardsSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -367,6 +411,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("For", SegmentPath.RectTransformOffsetMax, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformOffsetMaxForSegment : TowardsSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -377,6 +422,7 @@ namespace Common.Coroutines.Segments
     #region Pivot
     [Serializable]
     [SegmentMenu("Set", SegmentPath.RectTransformPivot, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformPivotSetSegment : SetSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -385,6 +431,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.RectTransformPivot, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformPivotSegment : TowardsSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -393,6 +440,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards X", SegmentPath.RectTransformPivot, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformPivotXSegment : TowardsSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -401,6 +449,7 @@ namespace Common.Coroutines.Segments
     
     [Serializable]
     [SegmentMenu("Towards Y", SegmentPath.RectTransformPivot, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformPivotYSegment : TowardsSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -409,6 +458,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.RectTransformPivot, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformPivotBetweenSegment : BetweenSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -417,6 +467,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between X", SegmentPath.RectTransformPivot, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformPivotXBetweenSegment : BetweenSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -425,6 +476,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between Y", SegmentPath.RectTransformPivot, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformPivotYBetweenSegment : BetweenSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -433,6 +485,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("By", SegmentPath.RectTransformPivot, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformPivotBySegment : TowardsSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -441,6 +494,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("For", SegmentPath.RectTransformPivot, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformPivotForSegment : TowardsSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -451,6 +505,7 @@ namespace Common.Coroutines.Segments
     #region SizeDelta
     [Serializable]
     [SegmentMenu("Set", SegmentPath.RectTransformSizeDelta, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformSizeDeltaSetSegment : SetSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -459,6 +514,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.RectTransformSizeDelta, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformSizeDeltaSegment : TowardsSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -467,6 +523,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards X", SegmentPath.RectTransformSizeDelta, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformSizeDeltaXSegment : TowardsSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -475,6 +532,7 @@ namespace Common.Coroutines.Segments
     
     [Serializable]
     [SegmentMenu("Towards Y", SegmentPath.RectTransformSizeDelta, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformSizeDeltaYSegment : TowardsSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -483,6 +541,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.RectTransformSizeDelta, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformSizeDeltaBetweenSegment : BetweenSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -491,6 +550,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between X", SegmentPath.RectTransformSizeDelta, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformSizeDeltaXBetweenSegment : BetweenSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -499,6 +559,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between Y", SegmentPath.RectTransformSizeDelta, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformSizeDeltaYBetweenSegment : BetweenSegment<RectTransform, float>
     {
         public override IEnumerator Build()
@@ -507,6 +568,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("By", SegmentPath.RectTransformSizeDelta, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformSizeDeltaBySegment : TowardsSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()
@@ -515,6 +577,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("For", SegmentPath.RectTransformSizeDelta, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class RectTransformSizeDeltaForSegment : TowardsSegment<RectTransform, Vector2>
     {
         public override IEnumerator Build()

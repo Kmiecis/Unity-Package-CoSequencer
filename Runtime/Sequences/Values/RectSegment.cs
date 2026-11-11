@@ -6,6 +6,7 @@ namespace Common.Coroutines.Segments
 {
     [Serializable]
     [SegmentMenu("Rect", SegmentPath.Value, SegmentGroup.Value)]
+    [Obsolete("Use CoSequence instead")]
     public class RectSegment : ConsumerSegment<Rect>
     {
         public override IEnumerator Build()

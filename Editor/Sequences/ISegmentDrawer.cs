@@ -1,3 +1,4 @@
+using System;
 using Common.Coroutines;
 using UnityEditor;
 using UnityEngine;
@@ -5,6 +6,7 @@ using UnityEngine;
 namespace CommonEditor.Coroutines
 {
     [CustomPropertyDrawer(typeof(ISegment), true)]
+    [Obsolete("Use CoSequence instead")]
     public class ISegmentDrawer : PropertyDrawer
     {
         public override void OnGUI(Rect position, SerializedProperty property, GUIContent label)

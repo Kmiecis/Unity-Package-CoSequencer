@@ -5,6 +5,7 @@ namespace Common.Coroutines
 {
     [Serializable]
     [SegmentMenu("Repeat", SegmentPath.Utility, SegmentGroup.Utility)]
+    [Obsolete("Use CoSequence instead")]
     public class RepeatDecorator : Decorator
     {
         public int repeats;
@@ -14,6 +15,7 @@ namespace Common.Coroutines
     }
 
     [SegmentMenu("Repeat Infinitely", SegmentPath.Utility, SegmentGroup.Utility)]
+    [Obsolete("Use CoSequence instead")]
     public class RepeatInfinitelyDecorator : Decorator
     {
         public override IEnumerator Build(ILink previous)

@@ -7,6 +7,7 @@ namespace Common.Coroutines.Segments
     #region Pitch
     [Serializable]
     [SegmentMenu("Set", SegmentPath.AudioSourcePitch, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class AudioSourcePitchSetSegment : SetSegment<AudioSource, float>
     {
         public override void OnValidate()
@@ -18,6 +19,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.AudioSourcePitch, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class AudioSourcePitchSegment : TowardsSegment<AudioSource, float>
     {
         public override void OnValidate()
@@ -29,6 +31,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.AudioSourcePitch, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class AudioSourcePitchBetweenSegment : BetweenSegment<AudioSource, float>
     {
         public override void OnValidate()
@@ -45,6 +48,7 @@ namespace Common.Coroutines.Segments
     #region Volume
     [Serializable]
     [SegmentMenu("Set", SegmentPath.AudioSourceVolume, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class AudioSourceVolumeSetSegment : SetSegment<AudioSource, float>
     {
         public override void OnValidate()
@@ -56,6 +60,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.AudioSourceVolume, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class AudioSourceVolumeSegment : TowardsSegment<AudioSource, float>
     {
         public override void OnValidate()
@@ -67,6 +72,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.AudioSourceVolume, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class AudioSourceVolumeBetweenSegment : BetweenSegment<AudioSource, float>
     {
         public override void OnValidate()

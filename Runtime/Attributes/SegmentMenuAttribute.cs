@@ -3,6 +3,7 @@ using System;
 namespace Common.Coroutines
 {
     [AttributeUsage(AttributeTargets.Class)]
+    [Obsolete("Use CoSequence instead")]
     public class SegmentMenuAttribute : Attribute
     {
         public readonly string fileName;
@@ -21,6 +22,7 @@ namespace Common.Coroutines
         }
     }
 
+    [Obsolete("Use CoSequence instead")]
     public static class SegmentMenuAttributeExtensions
     {
         public static string GetMenuPathOrDefault(this SegmentMenuAttribute self, string defaultValue = SegmentPath.Custom)

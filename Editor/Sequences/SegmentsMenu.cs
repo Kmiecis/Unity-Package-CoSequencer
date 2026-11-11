@@ -9,6 +9,7 @@ using UnityEngine;
 
 namespace CommonEditor.Coroutines
 {
+    [Obsolete("Use CoSequence instead")]
     internal class SegmentsMenu
     {
         private class EntryData : IComparable<EntryData>
@@ -87,10 +88,6 @@ namespace CommonEditor.Coroutines
             var types = GetValidTypes();
             foreach (var type in types)
             {
-                var obsolete = type.GetCustomAttribute<ObsoleteAttribute>();
-                if (obsolete != null)
-                    continue;
-
                 var attribute = type.GetCustomAttribute<SegmentMenuAttribute>();
 
                 var menuPath = attribute.GetMenuPathOrDefault();

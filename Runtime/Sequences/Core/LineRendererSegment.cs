@@ -7,6 +7,7 @@ namespace Common.Coroutines.Segments
     #region Color
     [Serializable]
     [SegmentMenu("Set", SegmentPath.LineRendererStartColor, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LineRendererStartColorSetSegment : SetSegment<LineRenderer, Color>
     {
         public LineRendererStartColorSetSegment()
@@ -18,6 +19,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.LineRendererStartColor, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LineRendererStartColorSegment : TowardsSegment<LineRenderer, Color>
     {
         public LineRendererStartColorSegment()
@@ -29,6 +31,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.LineRendererStartColor, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LineRendererStartColorBetweenSegment : BetweenSegment<LineRenderer, Color>
     {
         public LineRendererStartColorBetweenSegment()
@@ -43,6 +46,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Set", SegmentPath.LineRendererEndColor, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LineRendererEndColorSetSegment : SetSegment<LineRenderer, Color>
     {
         public LineRendererEndColorSetSegment()
@@ -54,6 +58,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.LineRendererEndColor, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LineRendererEndColorSegment : TowardsSegment<LineRenderer, Color>
     {
         public LineRendererEndColorSegment()
@@ -65,6 +70,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.LineRendererEndColor, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LineRendererEndColorBetweenSegment : BetweenSegment<LineRenderer, Color>
     {
         public LineRendererEndColorBetweenSegment()
@@ -81,6 +87,7 @@ namespace Common.Coroutines.Segments
     #region Fade
     [Serializable]
     [SegmentMenu("Set", SegmentPath.LineRendererStartFade, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LineRendererStartFadeSetSegment : SetSegment<LineRenderer, float>
     {
         public override void OnValidate()
@@ -92,6 +99,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.LineRendererStartFade, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LineRendererStartFadeSegment : TowardsSegment<LineRenderer, float>
     {
         public override void OnValidate()
@@ -103,6 +111,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.LineRendererStartFade, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LineRendererStartFadeBetweenSegment : BetweenSegment<LineRenderer, float>
     {
         public override void OnValidate()
@@ -117,6 +126,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Set", SegmentPath.LineRendererEndFade, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LineRendererEndFadeSetSegment : SetSegment<LineRenderer, float>
     {
         public override void OnValidate()
@@ -128,6 +138,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.LineRendererEndFade, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LineRendererEndFadeSegment : TowardsSegment<LineRenderer, float>
     {
         public override void OnValidate()
@@ -139,6 +150,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.LineRendererEndFade, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LineRendererEndFadeBetweenSegment : BetweenSegment<LineRenderer, float>
     {
         public override void OnValidate()
@@ -155,6 +167,7 @@ namespace Common.Coroutines.Segments
     #region Width
     [Serializable]
     [SegmentMenu("Set", SegmentPath.LineRendererStartWidth, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LineRendererStartWidthSetSegment : SetSegment<LineRenderer, float>
     {
         public override IEnumerator Build()
@@ -163,6 +176,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.LineRendererStartWidth, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LineRendererStartWidthSegment : TowardsSegment<LineRenderer, float>
     {
         public override IEnumerator Build()
@@ -171,6 +185,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.LineRendererStartWidth, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LineRendererStartWidthBetweenSegment : BetweenSegment<LineRenderer, float>
     {
         public override IEnumerator Build()
@@ -179,6 +194,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Set", SegmentPath.LineRendererEndWidth, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LineRendererEndWidthSetSegment : SetSegment<LineRenderer, float>
     {
         public override IEnumerator Build()
@@ -187,6 +203,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.LineRendererEndWidth, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LineRendererEndWidthSegment : TowardsSegment<LineRenderer, float>
     {
         public override IEnumerator Build()
@@ -195,6 +212,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.LineRendererEndWidth, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LineRendererEndWidthBetweenSegment : BetweenSegment<LineRenderer, float>
     {
         public override IEnumerator Build()

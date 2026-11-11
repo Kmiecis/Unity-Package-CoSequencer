@@ -8,6 +8,7 @@ namespace Common.Coroutines.Segments
     #region FillAmount
     [Serializable]
     [SegmentMenu("Set", SegmentPath.ImageFillAmount, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ImageFillAmountSetSegment : SetSegment<Image, float>
     {
         public override void OnValidate()
@@ -19,6 +20,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.ImageFillAmount, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ImageFillAmountSegment : TowardsSegment<Image, float>
     {
         public override void OnValidate()
@@ -30,6 +32,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.ImageFillAmount, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ImageFillAmountBetweenSegment : BetweenSegment<Image, float>
     {
         public override void OnValidate()
@@ -46,6 +49,7 @@ namespace Common.Coroutines.Segments
     #region Graphic
     [Serializable]
     [SegmentMenu("Set", SegmentPath.ImageColor, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ImageColorSetSegment : TowardsSegment<Image, Color>
     {
         public ImageColorSetSegment()
@@ -57,6 +61,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.ImageColor, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ImageColorSegment : TowardsSegment<Image, Color>
     {
         public ImageColorSegment()
@@ -68,6 +73,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.ImageColor, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ImageColorBetweenSegment : BetweenSegment<Image, Color>
     {
         public ImageColorBetweenSegment()
@@ -82,6 +88,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Set", SegmentPath.ImageFade, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ImageFadeSetSegment : TowardsSegment<Image, float>
     {
         public override void OnValidate()
@@ -93,6 +100,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.ImageFade, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ImageFadeSegment : TowardsSegment<Image, float>
     {
         public override void OnValidate()
@@ -104,6 +112,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.ImageFade, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ImageFadeBetweenSegment : BetweenSegment<Image, float>
     {
         public override void OnValidate()
@@ -118,6 +127,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Gradient", SegmentPath.Image, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ImageGradientSegment : TowardsSegment<Image, Gradient>
     {
         public override IEnumerator Build()

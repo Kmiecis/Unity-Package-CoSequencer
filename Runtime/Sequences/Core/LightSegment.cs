@@ -7,6 +7,7 @@ namespace Common.Coroutines.Segments
     #region Color
     [Serializable]
     [SegmentMenu("Set", SegmentPath.LightColor, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LightColorSetSegment : SetSegment<Light, Color>
     {
         public LightColorSetSegment()
@@ -18,6 +19,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.LightColor, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LightColorSegment : TowardsSegment<Light, Color>
     {
         public LightColorSegment()
@@ -29,6 +31,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.LightColor, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LightColorBetweenSegment : BetweenSegment<Light, Color>
     {
         public LightColorBetweenSegment()
@@ -45,6 +48,7 @@ namespace Common.Coroutines.Segments
     #region Intensity
     [Serializable]
     [SegmentMenu("Set", SegmentPath.LightIntensity, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LightIntensitySetSegment : SetSegment<Light, float>
     {
         public override void OnValidate()
@@ -56,6 +60,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.LightIntensity, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LightIntensitySegment : TowardsSegment<Light, float>
     {
         public override void OnValidate()
@@ -67,6 +72,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.LightIntensity, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LightIntensityBetweenSegment : BetweenSegment<Light, float>
     {
         public override void OnValidate()
@@ -83,6 +89,7 @@ namespace Common.Coroutines.Segments
     #region Range
     [Serializable]
     [SegmentMenu("Set", SegmentPath.LightRange, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LightRangeSetSegment : SetSegment<Light, float>
     {
         public override IEnumerator Build()
@@ -91,6 +98,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.LightRange, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LightRangeSegment : TowardsSegment<Light, float>
     {
         public override IEnumerator Build()
@@ -99,6 +107,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.LightRange, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LightRangeBetweenSegment : BetweenSegment<Light, float>
     {
         public override IEnumerator Build()
@@ -109,6 +118,7 @@ namespace Common.Coroutines.Segments
     #region ShadowStrength
     [Serializable]
     [SegmentMenu("Set", SegmentPath.LightShadowStrength, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LightShadowStrengthSetSegment : SetSegment<Light, float>
     {
         public override void OnValidate()
@@ -120,6 +130,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.LightShadowStrength, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LightShadowStrengthSegment : TowardsSegment<Light, float>
     {
         public override void OnValidate()
@@ -131,6 +142,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.LightShadowStrength, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class LightShadowStrengthBetweenSegment : BetweenSegment<Light, float>
     {
         public override void OnValidate()

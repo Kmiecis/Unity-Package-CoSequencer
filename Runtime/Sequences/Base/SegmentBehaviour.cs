@@ -1,8 +1,10 @@
+using System;
 using System.Collections;
 using UnityEngine;
 
 namespace Common.Coroutines
 {
+    [Obsolete("Use CoSequence instead")]
     public abstract class SegmentBehaviour : MonoBehaviour, ISegment
     {
         private Coroutine _coroutine;

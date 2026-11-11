@@ -1,5 +1,7 @@
+using System;
 namespace Common.Coroutines
 {
+    [Obsolete("Use CoSequence instead")]
     public static class SegmentGroup
     {
         public const int Core = 1000;

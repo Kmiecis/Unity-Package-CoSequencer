@@ -196,33 +196,71 @@ namespace Common.Examples
 </p>
 </details>
 
+## CoSequence
+
+Sequences can also be built in the Inspector, without writing any code.
+
+1. Add the `Co Sequence` component (`Common/Coroutines/Co Sequence`) to a GameObject.
+2. Pick a segment from its dropdown. `Utility/Sequential`, `Utility/Parallel` and `Utility/Repeat` hold other segments, so any sequence can be nested.
+3. Enable the component. The sequence plays in `OnEnable` and stops in `OnDisable`. A freshly added component starts disabled, so nothing plays until you choose to.
+
+The sequence can also be played from code with `Play()` and stopped with `Stop()`, and previewed straight from the Inspector with its `Play` button, in Play Mode as well as in Edit Mode.
+
+Timed segments carry a list of properties. The first one is always present and is a `Timer` by default:
+
+- `Timer` - duration in scaled time
+- `Realtimer` - duration in unscaled time
+- `Easer` - eases progress with an `AnimationCurve`
+- `Ease Type` - eases progress with a built-in easing function
+
+Without an easer property a segment progresses linearly.
+
 <details>
 <summary>
-Custom Segment added to Inspector
+Custom segment and property
 </summary>
 <p>
+
+Every non-abstract `[Serializable]` class implementing `ICoSegment` shows up in the segment dropdown, and every one implementing `ICoTimerProperty` or `ICoEaserProperty` shows up in the property dropdown.  
+`CoTowardsSegment` and `CoBetweenSegment` are handy bases for a segment animating a component value, while `CoSegment` is the base for anything else.
 
 ```cs
 using Common.Coroutines;
 using System;
+using System.Collections;
+using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
-using System.Collections;
 
 namespace Common.Examples
 {
+    // Shows up in every segment dropdown
     [Serializable]
-    [SegmentMenu("Towards", "TextMeshPro/Fade", SegmentGroup.Custom)]
-    public class TextProFadeSegment : TowardsSegment<TMP_Text, float>
+    public class CoTextProFade : CoTowardsSegment<TMP_Text, float>
     {
         public override void OnValidate()
-            => target = Mathf.Clamp(target, 0.0f, 1.0f);
+        {
+            base.OnValidate();
+            _target = Mathf.Clamp(_target, 0.0f, 1.0f);
+        }
 
         public override IEnumerator Build()
-            => component.CoFade(target, duration, easer.Evaluate);
+            => _component.CoFade(_target, GetTimer());
+    }
+
+    // Shows up in every property dropdown
+    [Serializable]
+    public class CoStepsProperty : ICoEaserProperty
+    {
+        [SerializeField] private int _steps = 4;
+
+        public IEnumerator<float> Ease(IEnumerator<float> timer)
+            => Yield.Into(timer, t => Mathf.Floor(t * _steps) / _steps);
     }
 }
 ```
+
+A custom type is listed under its class name. To give it a name and a menu path, mark it with any attribute called `NamedReferenceAttribute` that has public `name` and `path` string fields.
 
 </p>
 </details>

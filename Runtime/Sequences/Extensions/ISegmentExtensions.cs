@@ -1,7 +1,9 @@
+using System;
 using UnityEngine;
 
 namespace Common.Coroutines
 {
+    [Obsolete("Use CoSequence instead")]
     public static class ISegmentExtensions
     {
         public static Coroutine Start(this ISegment self, MonoBehaviour target)

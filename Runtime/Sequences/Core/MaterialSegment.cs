@@ -4,28 +4,31 @@ using UnityEngine;
 
 namespace Common.Coroutines.Segments
 {
+    [Obsolete("Use CoSequence instead")]
     public abstract class MaterialSetSegment<T> : SetSegment<Material, T>
     {
         [SerializeField] protected string _property;
-        [SerializeField][HideInInspector] protected int _propertyId;
+        [SerializeField, HideInInspector] protected int _propertyId;
 
         public override void OnValidate()
             => _propertyId = Shader.PropertyToID(_property);
     }
 
+    [Obsolete("Use CoSequence instead")]
     public abstract class MaterialTowardsSegment<T> : TowardsSegment<Material, T>
     {
         [SerializeField] protected string _property;
-        [SerializeField][HideInInspector] protected int _propertyId;
+        [SerializeField, HideInInspector] protected int _propertyId;
 
         public override void OnValidate()
             => _propertyId = Shader.PropertyToID(_property);
     }
 
+    [Obsolete("Use CoSequence instead")]
     public abstract class MaterialBetweenSegment<T> : BetweenSegment<Material, T>
     {
         [SerializeField] protected string _property;
-        [SerializeField][HideInInspector] protected int _propertyId;
+        [SerializeField, HideInInspector] protected int _propertyId;
 
         public override void OnValidate()
             => _propertyId = Shader.PropertyToID(_property);
@@ -34,6 +37,7 @@ namespace Common.Coroutines.Segments
     #region Color
     [Serializable]
     [SegmentMenu("Set", SegmentPath.MaterialColor, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class MaterialColorSetSegment : MaterialSetSegment<Color>
     {
         public MaterialColorSetSegment()
@@ -45,6 +49,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.MaterialColor, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class MaterialColorSegment : MaterialTowardsSegment<Color>
     {
         public MaterialColorSegment()
@@ -56,6 +61,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.MaterialColor, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class MaterialColorBetweenSegment : MaterialBetweenSegment<Color>
     {
         public MaterialColorBetweenSegment()
@@ -72,6 +78,7 @@ namespace Common.Coroutines.Segments
     #region Fade
     [Serializable]
     [SegmentMenu("Set", SegmentPath.MaterialFade, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class MaterialFadeSetSegment : MaterialSetSegment<float>
     {
         public override void OnValidate()
@@ -87,6 +94,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.MaterialFade, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class MaterialFadeSegment : MaterialTowardsSegment<float>
     {
         public override void OnValidate()
@@ -102,6 +110,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.MaterialFade, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class MaterialFadeBetweenSegment : MaterialBetweenSegment<float>
     {
         public override void OnValidate()
@@ -120,6 +129,7 @@ namespace Common.Coroutines.Segments
     #region Gradient
     [Serializable]
     [SegmentMenu("Gradient", SegmentPath.Material, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class MaterialGradientSegment : MaterialTowardsSegment<Gradient>
     {
         public override IEnumerator Build()
@@ -130,6 +140,7 @@ namespace Common.Coroutines.Segments
     #region Float
     [Serializable]
     [SegmentMenu("Set", SegmentPath.MaterialFloat, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class MaterialFloatSetSegment : MaterialSetSegment<float>
     {
         public override IEnumerator Build()
@@ -138,6 +149,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.MaterialFloat, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class MaterialFloatSegment : MaterialTowardsSegment<float>
     {
         public override IEnumerator Build()
@@ -146,6 +158,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.MaterialFloat, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class MaterialFloatBetweenSegment : MaterialBetweenSegment<float>
     {
         public override IEnumerator Build()
@@ -156,6 +169,7 @@ namespace Common.Coroutines.Segments
     #region Tiling
     [Serializable]
     [SegmentMenu("Set", SegmentPath.MaterialTiling, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class MaterialTilingSetSegment : MaterialSetSegment<Vector2>
     {
         public override IEnumerator Build()
@@ -164,6 +178,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.MaterialTiling, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class MaterialTilingSegment : MaterialTowardsSegment<Vector2>
     {
         public override IEnumerator Build()
@@ -172,6 +187,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.MaterialTiling, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class MaterialTilingBetweenSegment : MaterialBetweenSegment<Vector2>
     {
         public override IEnumerator Build()
@@ -182,6 +198,7 @@ namespace Common.Coroutines.Segments
     #region Offset
     [Serializable]
     [SegmentMenu("Set", SegmentPath.MaterialOffset, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class MaterialOffsetSetSegment : MaterialSetSegment<Vector2>
     {
         public override IEnumerator Build()
@@ -190,6 +207,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.MaterialOffset, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class MaterialOffsetSegment : MaterialTowardsSegment<Vector2>
     {
         public override IEnumerator Build()
@@ -198,6 +216,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.MaterialOffset, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class MaterialOffsetBetweenSegment : MaterialBetweenSegment<Vector2>
     {
         public override IEnumerator Build()
@@ -208,6 +227,7 @@ namespace Common.Coroutines.Segments
     #region Vector
     [Serializable]
     [SegmentMenu("Set", SegmentPath.MaterialVector, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class MaterialVectorSetSegment : MaterialSetSegment<Vector4>
     {
         public override IEnumerator Build()
@@ -216,6 +236,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.MaterialVector, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class MaterialVectorSegment : MaterialTowardsSegment<Vector4>
     {
         public override IEnumerator Build()
@@ -224,6 +245,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.MaterialVector, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class MaterialVectorBetweenSegment : MaterialBetweenSegment<Vector4>
     {
         public override IEnumerator Build()

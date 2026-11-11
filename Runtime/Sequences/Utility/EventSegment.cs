@@ -6,6 +6,7 @@ namespace Common.Coroutines.Segments
 {
     [Serializable]
     [SegmentMenu("Event", SegmentPath.Utility, SegmentGroup.Utility)]
+    [Obsolete("Use CoSequence instead")]
     public class EventSegment : Segment
     {
         public UnityEvent action;

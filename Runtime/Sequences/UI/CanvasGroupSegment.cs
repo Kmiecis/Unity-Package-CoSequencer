@@ -7,6 +7,7 @@ namespace Common.Coroutines.Segments
     #region Fade
     [Serializable]
     [SegmentMenu("Set", SegmentPath.CanvasGroupFade, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class CanvasGroupFadeSetSegment : SetSegment<CanvasGroup, float>
     {
         public override void OnValidate()
@@ -18,6 +19,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.CanvasGroupFade, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class CanvasGroupFadeSegment : TowardsSegment<CanvasGroup, float>
     {
         public override void OnValidate()
@@ -29,6 +31,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.CanvasGroupFade, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class CanvasGroupFadeBetweenSegment : BetweenSegment<CanvasGroup, float>
     {
         public override void OnValidate()

@@ -5,6 +5,7 @@ namespace Common.Coroutines.Segments
 {
     [Serializable]
     [SegmentMenu("Time", SegmentPath.Wait, SegmentGroup.Utility)]
+    [Obsolete("Use CoSequence instead")]
     public class WaitTimeSegment : Segment
     {
         public float duration = 1.0f;
@@ -15,6 +16,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Realtime", SegmentPath.Wait, SegmentGroup.Utility)]
+    [Obsolete("Use CoSequence instead")]
     public class WaitRealtimeSegment : Segment
     {
         public float duration = 1.0f;
@@ -25,6 +27,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Frames", SegmentPath.Wait, SegmentGroup.Utility)]
+    [Obsolete("Use CoSequence instead")]
     public class WaitFramesSegment : Segment
     {
         public int frames = 1;

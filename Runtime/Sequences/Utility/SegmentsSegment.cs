@@ -6,6 +6,7 @@ using System.Collections;
 namespace Common.Coroutines.Segments
 {
     [Serializable]
+    [Obsolete("Use CoSequence instead")]
     public abstract class SegmentsSegment : Segment
     {
         [SerializeReference]
@@ -37,6 +38,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Sequence", SegmentPath.Utility, SegmentGroup.Utility)]
+    [Obsolete("Use CoSequence instead")]
     public class SequenceSegment : SegmentsSegment
     {
         public override IEnumerator Build()
@@ -60,6 +62,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Parallel", SegmentPath.Utility, SegmentGroup.Utility)]
+    [Obsolete("Use CoSequence instead")]
     public class ParallelSegment : SegmentsSegment
     {
         public override IEnumerator Build()
@@ -81,6 +84,7 @@ namespace Common.Coroutines.Segments
         }
     }
 
+    [Obsolete("Use CoSequence instead")]
     public static class SegmentsSegmentExtensions
     {
         public static IEnumerable<T> GetSegments<T>(this SegmentsSegment self)

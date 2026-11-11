@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -5,6 +6,7 @@ using UnityEngine;
 namespace Common.Coroutines
 {
     [AddComponentMenu(nameof(Common) + "/" + nameof(Coroutines) + "/Co Sequencer")]
+    [Obsolete("Use CoSequence instead")]
     public class CoSequencer : SegmentBehaviour
     {
         [SerializeReference]
@@ -50,7 +52,8 @@ namespace Common.Coroutines
         }
     }
 
-    public static class CoSequenceExtensions
+    [Obsolete("Use CoSequence instead")]
+    public static class CoSequencerExtensions
     {
         public static IEnumerable<T> GetSegments<T>(this CoSequencer self)
             where T : ISegment

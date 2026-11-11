@@ -7,6 +7,7 @@ namespace Common.Coroutines.Segments
     #region Move
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.Rigidbody2DMove, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class Rigidbody2DMoveSegment : TowardsSegment<Rigidbody2D, Vector2>
     {
         public override IEnumerator Build()
@@ -15,6 +16,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards X", SegmentPath.Rigidbody2DMove, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class Rigidbody2DMoveXSegment : TowardsSegment<Rigidbody2D, float>
     {
         public override IEnumerator Build()
@@ -23,6 +25,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards Y", SegmentPath.Rigidbody2DMove, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class Rigidbody2DMoveYSegment : TowardsSegment<Rigidbody2D, float>
     {
         public override IEnumerator Build()
@@ -31,6 +34,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.Rigidbody2DMove, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class Rigidbody2DMoveBetweenSegment : BetweenSegment<Rigidbody2D, Vector2>
     {
         public override IEnumerator Build()
@@ -39,6 +43,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between X", SegmentPath.Rigidbody2DMove, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class Rigidbody2DMoveXBetweenSegment : BetweenSegment<Rigidbody2D, float>
     {
         public override IEnumerator Build()
@@ -47,6 +52,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between Y", SegmentPath.Rigidbody2DMove, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class Rigidbody2DMoveYBetweenSegment : BetweenSegment<Rigidbody2D, float>
     {
         public override IEnumerator Build()
@@ -57,6 +63,7 @@ namespace Common.Coroutines.Segments
     #region Rotate
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.Rigidbody2DRotate, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class Rigidbody2DRotateSegment : TowardsSegment<Rigidbody2D, float>
     {
         public override IEnumerator Build()
@@ -65,6 +72,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.Rigidbody2DRotate, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class Rigidbody2DRotateBetweenSegment : BetweenSegment<Rigidbody2D, float>
     {
         public override IEnumerator Build()

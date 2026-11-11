@@ -7,6 +7,7 @@ namespace Common.Coroutines.Segments
     #region Color
     [Serializable]
     [SegmentMenu("Set", SegmentPath.TrailRendererStartColor, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TrailRendererStartColorSetSegment : SetSegment<TrailRenderer, Color>
     {
         public TrailRendererStartColorSetSegment()
@@ -18,6 +19,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.TrailRendererStartColor, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TrailRendererStartColorSegment : TowardsSegment<TrailRenderer, Color>
     {
         public TrailRendererStartColorSegment()
@@ -29,6 +31,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.TrailRendererStartColor, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TrailRendererStartColorBetweenSegment : BetweenSegment<TrailRenderer, Color>
     {
         public TrailRendererStartColorBetweenSegment()
@@ -43,6 +46,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Set", SegmentPath.TrailRendererEndColor, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TrailRendererEndColorSetSegment : SetSegment<TrailRenderer, Color>
     {
         public TrailRendererEndColorSetSegment()
@@ -54,6 +58,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.TrailRendererEndColor, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TrailRendererEndColorSegment : TowardsSegment<TrailRenderer, Color>
     {
         public TrailRendererEndColorSegment()
@@ -65,6 +70,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.TrailRendererEndColor, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TrailRendererEndColorBetweenSegment : BetweenSegment<TrailRenderer, Color>
     {
         public TrailRendererEndColorBetweenSegment()
@@ -81,6 +87,7 @@ namespace Common.Coroutines.Segments
     #region Fade
     [Serializable]
     [SegmentMenu("Set", SegmentPath.TrailRendererStartFade, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TrailRendererStartFadeSetSegment : SetSegment<TrailRenderer, float>
     {
         public override void OnValidate()
@@ -92,6 +99,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.TrailRendererStartFade, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TrailRendererStartFadeSegment : TowardsSegment<TrailRenderer, float>
     {
         public override void OnValidate()
@@ -103,6 +111,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.TrailRendererStartFade, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TrailRendererStartFadeBetweenSegment : BetweenSegment<TrailRenderer, float>
     {
         public override void OnValidate()
@@ -117,6 +126,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Set", SegmentPath.TrailRendererEndFade, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TrailRendererEndFadeSetSegment : SetSegment<TrailRenderer, float>
     {
         public override void OnValidate()
@@ -128,6 +138,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.TrailRendererEndFade, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TrailRendererEndFadeSegment : TowardsSegment<TrailRenderer, float>
     {
         public override void OnValidate()
@@ -139,6 +150,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.TrailRendererEndFade, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TrailRendererEndFadeBetweenSegment : BetweenSegment<TrailRenderer, float>
     {
         public override void OnValidate()
@@ -155,6 +167,7 @@ namespace Common.Coroutines.Segments
     #region Time
     [Serializable]
     [SegmentMenu("Set", SegmentPath.TrailRendererTime, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TrailRendererTimeSetSegment : SetSegment<TrailRenderer, float>
     {
         public override IEnumerator Build()
@@ -163,6 +176,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.TrailRendererTime, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TrailRendererTimeSegment : TowardsSegment<TrailRenderer, float>
     {
         public override IEnumerator Build()
@@ -171,6 +185,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.TrailRendererTime, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TrailRendererTimeBetweenSegment : BetweenSegment<TrailRenderer, float>
     {
         public override IEnumerator Build()
@@ -181,6 +196,7 @@ namespace Common.Coroutines.Segments
     #region Width
     [Serializable]
     [SegmentMenu("Set", SegmentPath.TrailRendererStartWidth, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TrailRendererStartWidthSetSegment : SetSegment<TrailRenderer, float>
     {
         public override IEnumerator Build()
@@ -189,6 +205,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.TrailRendererStartWidth, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TrailRendererStartWidthSegment : TowardsSegment<TrailRenderer, float>
     {
         public override IEnumerator Build()
@@ -197,6 +214,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.TrailRendererStartWidth, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TrailRendererStartWidthBetweenSegment : BetweenSegment<TrailRenderer, float>
     {
         public override IEnumerator Build()
@@ -205,6 +223,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Set", SegmentPath.TrailRendererEndWidth, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TrailRendererEndWidthSetSegment : SetSegment<TrailRenderer, float>
     {
         public override IEnumerator Build()
@@ -213,6 +232,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.TrailRendererEndWidth, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TrailRendererEndWidthSegment : TowardsSegment<TrailRenderer, float>
     {
         public override IEnumerator Build()
@@ -221,6 +241,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.TrailRendererEndWidth, SegmentGroup.Core)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TrailRendererEndWidthBetweenSegment : BetweenSegment<TrailRenderer, float>
     {
         public override IEnumerator Build()

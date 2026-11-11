@@ -8,6 +8,7 @@ namespace Common.Coroutines.Segments
     #region FontSize
     [Serializable]
     [SegmentMenu("Set", SegmentPath.TextFontSize, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TextFontSizeSetSegment : SetSegment<Text, int>
     {
         public override void OnValidate()
@@ -19,6 +20,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.TextFontSize, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TextFontSizeSegment : TowardsSegment<Text, int>
     {
         public override void OnValidate()
@@ -30,6 +32,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.TextFontSize, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TextFontSizeBetweenSegment : BetweenSegment<Text, int>
     {
         public override void OnValidate()
@@ -43,6 +46,7 @@ namespace Common.Coroutines.Segments
     #region Text
     [Serializable]
     [SegmentMenu("Set", SegmentPath.TextText, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TextTextSetSegment : SetSegment<Text, string>
     {
         public override IEnumerator Build()
@@ -51,6 +55,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Unwind", SegmentPath.TextText, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TextTextSegment : TowardsSegment<Text, string>
     {
         public override IEnumerator Build()
@@ -61,6 +66,7 @@ namespace Common.Coroutines.Segments
     #region Graphic
     [Serializable]
     [SegmentMenu("Set", SegmentPath.TextColor, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TextColorSetSegment : TowardsSegment<Text, Color>
     {
         public TextColorSetSegment()
@@ -72,6 +78,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.TextColor, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TextColorSegment : TowardsSegment<Text, Color>
     {
         public TextColorSegment()
@@ -83,6 +90,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.TextColor, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TextColorBetweenSegment : BetweenSegment<Text, Color>
     {
         public TextColorBetweenSegment()
@@ -97,6 +105,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Set", SegmentPath.TextFade, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TextFadeSetSegment : TowardsSegment<Text, float>
     {
         public override void OnValidate()
@@ -108,6 +117,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.TextFade, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TextFadeSegment : TowardsSegment<Text, float>
     {
         public override void OnValidate()
@@ -119,6 +129,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.TextFade, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TextFadeBetweenSegment : BetweenSegment<Text, float>
     {
         public override void OnValidate()
@@ -133,6 +144,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Gradient", SegmentPath.Text, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class TextGradientSegment : TowardsSegment<Text, Gradient>
     {
         public override IEnumerator Build()

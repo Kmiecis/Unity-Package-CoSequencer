@@ -1,3 +1,4 @@
+using System;
 using Common.Coroutines.Segments;
 using System.Collections;
 using System.Collections.Generic;
@@ -8,6 +9,7 @@ namespace CommonEditor.Coroutines.Segments
 {
     [CanEditMultipleObjects]
     [CustomPropertyDrawer(typeof(SegmentsSegment), true)]
+    [Obsolete("Use CoSequence instead")]
     public class SegmentsSegmentDrawer : PropertyDrawer
     {
         private readonly Dictionary<object, SegmentsMenu> _menus;

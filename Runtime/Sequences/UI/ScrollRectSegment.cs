@@ -8,6 +8,7 @@ namespace Common.Coroutines.Segments
     #region Position
     [Serializable]
     [SegmentMenu("Set", SegmentPath.ScrollRectPosition, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ScrollRectPositionSetSegment : SetSegment<ScrollRect, Vector2>
     {
         public override void OnValidate()
@@ -19,6 +20,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.ScrollRectPosition, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ScrollRectPositionSegment : TowardsSegment<ScrollRect, Vector2>
     {
         public override void OnValidate()
@@ -30,6 +32,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.ScrollRectPosition, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ScrollRectPositionBetweenSegment : BetweenSegment<ScrollRect, Vector2>
     {
         public override void OnValidate()
@@ -46,6 +49,7 @@ namespace Common.Coroutines.Segments
     #region HorizontalPosition
     [Serializable]
     [SegmentMenu("Set", SegmentPath.ScrollRectHorizontalPosition, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ScrollRectHorizontalPositionSetSegment : SetSegment<ScrollRect, float>
     {
         public override void OnValidate()
@@ -57,6 +61,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.ScrollRectHorizontalPosition, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ScrollRectHorizontalPositionSegment : TowardsSegment<ScrollRect, float>
     {
         public override void OnValidate()
@@ -68,6 +73,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.ScrollRectHorizontalPosition, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ScrollRectHorizontalPositionBetweenSegment : BetweenSegment<ScrollRect, float>
     {
         public override void OnValidate()
@@ -84,6 +90,7 @@ namespace Common.Coroutines.Segments
     #region VerticalPosition
     [Serializable]
     [SegmentMenu("Set", SegmentPath.ScrollRectVerticalPosition, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ScrollRectVerticalPositionSetSegment : SetSegment<ScrollRect, float>
     {
         public override void OnValidate()
@@ -95,6 +102,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.ScrollRectVerticalPosition, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ScrollRectVerticalPositionSegment : TowardsSegment<ScrollRect, float>
     {
         public override void OnValidate()
@@ -106,6 +114,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.ScrollRectVerticalPosition, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ScrollRectVerticalPositionBetweenSegment : BetweenSegment<ScrollRect, float>
     {
         public override void OnValidate()
@@ -122,6 +131,7 @@ namespace Common.Coroutines.Segments
     #region Velocity
     [Serializable]
     [SegmentMenu("Set", SegmentPath.ScrollRectVelocity, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ScrollRectVelocitySetSegment : SetSegment<ScrollRect, Vector2>
     {
         public override IEnumerator Build()
@@ -130,6 +140,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.ScrollRectVelocity, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ScrollRectVelocitySegment : TowardsSegment<ScrollRect, Vector2>
     {
         public override IEnumerator Build()
@@ -138,6 +149,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.ScrollRectVelocity, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ScrollRectVelocityBetweenSegment : BetweenSegment<ScrollRect, Vector2>
     {
         public override IEnumerator Build()
@@ -148,6 +160,7 @@ namespace Common.Coroutines.Segments
     #region HorizontalVelocity
     [Serializable]
     [SegmentMenu("Set", SegmentPath.ScrollRectHorizontalVelocity, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ScrollRectHorizontalVelocitySetSegment : SetSegment<ScrollRect, float>
     {
         public override IEnumerator Build()
@@ -156,6 +169,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.ScrollRectHorizontalVelocity, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ScrollRectHorizontalVelocitySegment : TowardsSegment<ScrollRect, float>
     {
         public override IEnumerator Build()
@@ -164,6 +178,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.ScrollRectHorizontalVelocity, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ScrollRectHorizontalVelocityBetweenSegment : BetweenSegment<ScrollRect, float>
     {
         public override IEnumerator Build()
@@ -174,6 +189,7 @@ namespace Common.Coroutines.Segments
     #region VerticalVelocity
     [Serializable]
     [SegmentMenu("Set", SegmentPath.ScrollRectVerticalVelocity, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ScrollRectVerticalVelocitySetSegment : SetSegment<ScrollRect, float>
     {
         public override IEnumerator Build()
@@ -182,6 +198,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.ScrollRectVerticalVelocity, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ScrollRectVerticalVelocitySegment : TowardsSegment<ScrollRect, float>
     {
         public override IEnumerator Build()
@@ -190,6 +207,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.ScrollRectVerticalVelocity, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class ScrollRectVerticalVelocityBetweenSegment : BetweenSegment<ScrollRect, float>
     {
         public override IEnumerator Build()

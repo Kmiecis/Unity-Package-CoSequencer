@@ -1,7 +1,9 @@
+using System;
 using System.Collections;
 
 namespace Common.Coroutines
 {
+    [Obsolete("Use CoSequence instead")]
     internal sealed class WithLink : ILink
     {
         private readonly ILink _prev;

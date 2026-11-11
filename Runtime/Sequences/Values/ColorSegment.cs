@@ -6,6 +6,7 @@ namespace Common.Coroutines.Segments
 {
     [Serializable]
     [SegmentMenu("Color", SegmentPath.Value, SegmentGroup.Value)]
+    [Obsolete("Use CoSequence instead")]
     public class ColorSegment : ConsumerSegment<Color>
     {
         public override IEnumerator Build()

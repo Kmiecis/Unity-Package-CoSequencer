@@ -8,6 +8,7 @@ namespace Common.Coroutines.Segments
     #region Value
     [Serializable]
     [SegmentMenu("Set", SegmentPath.SliderValue, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class SliderValueSetSegment : SetSegment<Slider, float>
     {
         public override IEnumerator Build()
@@ -16,6 +17,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.SliderValue, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class SliderValueSegment : TowardsSegment<Slider, float>
     {
         public override IEnumerator Build()
@@ -24,6 +26,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.SliderValue, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class SliderValueBetweenSegment : BetweenSegment<Slider, float>
     {
         public override IEnumerator Build()
@@ -34,6 +37,7 @@ namespace Common.Coroutines.Segments
     #region NormalizedValue
     [Serializable]
     [SegmentMenu("Set", SegmentPath.SliderNormalizedValue, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class SliderNormalizedValueSetSegment : SetSegment<Slider, float>
     {
         public override void OnValidate()
@@ -45,6 +49,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.SliderNormalizedValue, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class SliderNormalizedValueSegment : TowardsSegment<Slider, float>
     {
         public override void OnValidate()
@@ -56,6 +61,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.SliderNormalizedValue, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class SliderNormalizedValueBetweenSegment : BetweenSegment<Slider, float>
     {
         public override void OnValidate()

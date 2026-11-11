@@ -8,6 +8,7 @@ namespace Common.Coroutines.Segments
     #region Shadow
     [Serializable]
     [SegmentMenu("Set", SegmentPath.OutlineEffectColor, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class OutlineEffectColorSetSegment : SetSegment<Outline, Color>
     {
         public OutlineEffectColorSetSegment()
@@ -19,6 +20,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.OutlineEffectColor, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class OutlineEffectColorSegment : TowardsSegment<Outline, Color>
     {
         public OutlineEffectColorSegment()
@@ -30,6 +32,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.OutlineEffectColor, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class OutlineEffectColorBetweenSegment : BetweenSegment<Outline, Color>
     {
         public OutlineEffectColorBetweenSegment()
@@ -44,6 +47,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Set", SegmentPath.OutlineEffectFade, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class OutlineEffectFadeSetSegment : SetSegment<Outline, float>
     {
         public override void OnValidate()
@@ -55,6 +59,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Towards", SegmentPath.OutlineEffectFade, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class OutlineEffectFadeSegment : TowardsSegment<Outline, float>
     {
         public override void OnValidate()
@@ -66,6 +71,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Between", SegmentPath.OutlineEffectFade, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class OutlineEffectFadeBetweenSegment : BetweenSegment<Outline, float>
     {
         public override void OnValidate()
@@ -80,6 +86,7 @@ namespace Common.Coroutines.Segments
 
     [Serializable]
     [SegmentMenu("Effect Gradient", SegmentPath.Outline, SegmentGroup.UI)]
+    [Obsolete("Use CoSequence instead")]
     public sealed class OutlineEffectGradientSegment : TowardsSegment<Outline, Gradient>
     {
         public override IEnumerator Build()

@@ -5,6 +5,7 @@ namespace Common.Coroutines.Segments
 {
     [Serializable]
     [SegmentMenu("Float", SegmentPath.Value, SegmentGroup.Value)]
+    [Obsolete("Use CoSequence instead")]
     public class FloatSegment : ConsumerSegment<float>
     {
         public override IEnumerator Build()
